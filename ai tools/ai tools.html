@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+    <link rel="stylesheet" href="ai tools.css">
+</head>
+<body>
+
+<header>
+    <h1>My Portfolio</h1>
+    <p>Welcome to My Personal Website</p>
+</header>
+
+<div class="container">
+
+    <section class="profile">
+        <img id="profilePic"
+             src="https://via.placeholder.com/150"
+             alt="Profile Picture">
+
+        <input type="file" id="upload"
+               accept="image/*">
+
+        <h2 id="displayName">Your Name</h2>
+        <p id="displayAddress">Your Address</p>
+        <p id="displayPhone">Phone Number</p>
+        <p id="displayEmail">Email Address</p>
+    </section>
+
+    <section class="details">
+        <h2>Personal Information</h2>
+
+        <label>Full Name</label>
+        <input type="text" id="name"
+               placeholder="Enter your name">
+
+        <label>Address</label>
+        <textarea id="address"
+                  placeholder="Enter your address"></textarea>
+
+        <label>Phone Number</label>
+        <input type="tel" id="phone"
+               placeholder="Enter phone number">
+
+        <label>Email ID</label>
+        <input type="email" id="email"
+               placeholder="Enter email">
+
+        <label>Technical Skills</label>
+        <input type="text" id="skills"
+               placeholder="HTML, CSS, JavaScript, Python">
+
+        <label>About Me</label>
+        <textarea id="about"
+                  placeholder="Write about yourself"></textarea>
+
+        <button onclick="updatePortfolio()">
+            Update Portfolio
+        </button>
+    </section>
+
+    <section class="output">
+        <h2>About Me</h2>
+        <p id="displayAbout">
+            Your introduction will appear here.
+        </p>
+
+        <h2>Technical Skills</h2>
+        <div id="displaySkills"></div>
+
+        <button onclick="window.print()">
+            Download Portfolio / PDF
+        </button>
+    </section>
+
+</div>
+
+<footer>
+    <p>© 2026 My Personal Portfolio | All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
